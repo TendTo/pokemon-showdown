@@ -1,0 +1,19 @@
+{
+    // The browser build (vite.config.mts): vite-plugin-dts type-checks these files and emits their
+    // declarations. Besides browser/, it lists the files whose declarations browser/index.ts needs.
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "module": "ESNext"
+    },
+    "include": [
+        "./browser/**/*",
+        "./sim/*.ts",
+        "./lib/utils.ts",
+        "./lib/streams.ts",
+        "./data/tags.ts"
+    ],
+    "exclude": [
+        // exports the Node-only libraries too; browser/index.ts is the entry point instead
+        "./sim/index.ts"
+    ]
+}
