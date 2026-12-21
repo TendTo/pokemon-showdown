@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../browser/shims/path.ts"],
+  "sourcesContent": ["/**\n * Replaces Node's `path` in the browser build (see vite.config.mts). Paths are relative to the\n * project root, matching browser/modules.ts.\n */\nimport { normalize } from '../modules';\n\nexport function resolve(...paths: string[]) {\n\tlet resolved = '/';\n\tfor (const path of paths) {\n\t\tresolved = path.startsWith('/') ? path : `${resolved}/${path}`;\n\t}\n\treturn normalize(resolved);\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAIA,qBAA0B;AAEnB,SAAS,WAAW,OAAiB;AAC3C,MAAI,WAAW;AACf,aAAW,QAAQ,OAAO;AACzB,eAAW,KAAK,WAAW,GAAG,IAAI,OAAO,GAAG,QAAQ,IAAI,IAAI;AAAA,EAC7D;AACA,aAAO,0BAAU,QAAQ;AAC1B;",
+  "names": []
+}

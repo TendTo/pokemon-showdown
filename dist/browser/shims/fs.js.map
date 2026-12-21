@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../browser/shims/fs.ts"],
+  "sourcesContent": ["/**\n * Replaces Node's `fs` in the browser build (see vite.config.mts): the simulator only uses it to\n * list the mods, which are the ones bundled by browser/modules.ts.\n */\nimport { readdir } from '../modules';\n\nexport function readdirSync(dir: string) {\n\treturn readdir(dir);\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAIA,qBAAwB;AAEjB,SAAS,YAAY,KAAa;AACxC,aAAO,wBAAQ,GAAG;AACnB;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../browser/shims/lib.ts"],
+  "sourcesContent": ["/**\n * Replaces the lib/index.ts barrel in the browser build (see vite.config.mts): besides these, it\n * exports Node-only modules (FS, Net, ProcessManager...) that the simulator doesn't need.\n */\nexport * as Streams from '../../lib/streams';\nexport * as Utils from '../../lib/utils';\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAIA,cAAyB;AACzB,YAAuB;",
+  "names": []
+}
